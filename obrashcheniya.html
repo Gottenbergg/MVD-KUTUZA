@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0A2A52">
+    <title>Обращения граждан — МВД РМРП</title>
+    <meta name="description" content="Электронная приёмная Министерства внутренних дел РМРП: порядок подачи и рассмотрения обращений граждан, сроки и статусы.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="МВД РМРП">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Обращения граждан — МВД РМРП">
+    <meta property="og:description" content="Направьте обращение в Министерство внутренних дел РМРП и отслеживайте статус рассмотрения.">
+    <meta property="og:image" content="__SITE_URL__img/og-cover.jpg">
+    <meta property="og:url" content="__SITE_URL__obrashcheniya.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Обращения граждан — МВД РМРП">
+    <meta name="twitter:description" content="Электронная приёмная ведомства.">
+    <meta name="twitter:image" content="__SITE_URL__img/og-cover.jpg">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <section class="top" data-bg="petrovka">
+            <div class="wrap">
+                <p class="eyebrow">Приём обращений</p>
+                <h1>Обращения граждан</h1>
+                <p>Направьте обращение в Министерство внутренних дел РМРП. Каждое обращение регистрируется
+                    в системе и рассматривается в установленном порядке.</p>
+            </div>
+        </section>
+
+        <section class="s">
+            <div class="wrap two">
+                <div>
+                    <p class="eyebrow">Порядок</p>
+                    <h2>Как подать обращение</h2>
+                    <ol class="steps">
+                        <li class="rv"><i>1</i><span>Заполните форму: ФИО, e-mail, тема и текст обращения.</span></li>
+                        <li class="rv"><i>2</i><span>Обращение получает статус «Новое» и регистрируется в системе.</span></li>
+                        <li class="rv"><i>3</i><span>Сотрудник аппарата рассматривает обращение и готовит ответ.</span></li>
+                        <li class="rv"><i>4</i><span>Авторизованные граждане видят ответ в личном кабинете.</span></li>
+                    </ol>
+                    <p class="note">Срок рассмотрения — до 30 календарных дней. Не указывайте в обращении
+                        персональные данные третьих лиц без их согласия.</p>
+                    <p class="note auth-only" hidden>Вы вошли в аккаунт — обращения автоматически привязываются
+                        к профилю. <a href="akkaunt.html">Открыть личный кабинет</a>.</p>
+                </div>
+
+                <div class="panel formpanel">
+                    <h2>Форма обращения</h2>
+                    <div class="msg" id="appealMsg" role="status" hidden></div>
+                    <form id="appealForm" novalidate>
+                        <div class="field">
+                            <label for="appealName">ФИО / отображаемое имя</label>
+                            <input id="appealName" name="name" type="text" required minlength="2" maxlength="120"
+                                autocomplete="name" placeholder="Иванов Иван Иванович">
+                        </div>
+                        <div class="field">
+                            <label for="appealEmail">E-mail для ответа</label>
+                            <input id="appealEmail" name="email" type="email" required autocomplete="email"
+                                placeholder="name@example.com">
+                        </div>
+                        <div class="field">
+                            <label for="appealSubject">Тема обращения</label>
+                            <input id="appealSubject" name="subject" type="text" required maxlength="200"
+                                placeholder="Кратко о вопросе">
+                        </div>
+                        <div class="field">
+                            <label for="appealText">Текст обращения</label>
+                            <textarea id="appealText" name="text" rows="8" required maxlength="10000"
+                                placeholder="Опишите ситуацию подробно"></textarea>
+                        </div>
+                        <label class="check">
+                            <input id="appealConsent" type="checkbox" required>
+                            <span>Я подтверждаю достоверность сведений и согласен на обработку данных
+                                в соответствии с правилами портала.</span>
+                        </label>
+                        <button class="btn" type="submit" id="appealSubmit">Отправить обращение</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/appeals.js"></script>
+</body>
+
+</html>

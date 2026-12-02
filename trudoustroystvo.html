@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0A2A52">
+    <title>Трудоустройство — МВД РМРП</title>
+    <meta name="description" content="Служба в органах внутренних дел РМРП: актуальные вакансии, требования к кандидатам и подача заявки в кадровую службу.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="МВД РМРП">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Трудоустройство — МВД РМРП">
+    <meta property="og:description" content="Вакансии и заявка на службу в органах внутренних дел РМРП.">
+    <meta property="og:image" content="__SITE_URL__img/og-cover.jpg">
+    <meta property="og:url" content="__SITE_URL__trudoustroystvo.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Трудоустройство — МВД РМРП">
+    <meta name="twitter:description" content="Вакансии и заявка на службу в органах внутренних дел.">
+    <meta name="twitter:image" content="__SITE_URL__img/og-cover.jpg">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <section class="top" data-bg="police">
+            <div class="wrap">
+                <p class="eyebrow">Кадровая служба</p>
+                <h1>Трудоустройство</h1>
+                <p>Служба в органах внутренних дел: аппарат Министерства и подразделения ведомства.
+                    Актуальные вакансии и подача заявки.</p>
+            </div>
+        </section>
+
+        <section class="s">
+            <div class="wrap">
+                <p class="eyebrow">Условия</p>
+                <h2>Мы предлагаем</h2>
+                <div class="grid g4">
+                    <article class="card rv">
+                        <span class="card-index">01</span>
+                        <h3>Стабильность</h3>
+                        <p>Государственные гарантии и социальная защищённость сотрудников органов внутренних дел.</p>
+                    </article>
+                    <article class="card rv">
+                        <span class="card-index">02</span>
+                        <h3>Денежное довольствие</h3>
+                        <p>Конкурентоспособная оплата труда и поощрения за добросовестную службу.</p>
+                    </article>
+                    <article class="card rv">
+                        <span class="card-index">03</span>
+                        <h3>Развитие</h3>
+                        <p>Возможность карьерного роста, обучение и повышение квалификации.</p>
+                    </article>
+                    <article class="card rv">
+                        <span class="card-index">04</span>
+                        <h3>Социальный пакет</h3>
+                        <p>Льготы и гарантии, предусмотренные для сотрудников ведомства.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="s" style="padding-top:0">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Набор</p>
+                        <h2>Актуальные вакансии</h2>
+                    </div>
+                    <span class="admincount" id="vacancyCount"></span>
+                </div>
+                <div id="vacancyList" aria-live="polite" aria-busy="true">
+                    <span class="sr-only">Загрузка вакансий…</span>
+                    <div class="sk-rows" aria-hidden="true">
+                        <div class="sk-row"><div class="sk-row-body"><div class="skeleton sk-line lg"></div><div class="skeleton sk-line"></div><div class="skeleton sk-line md"></div></div></div>
+                        <div class="sk-row"><div class="sk-row-body"><div class="skeleton sk-line lg"></div><div class="skeleton sk-line"></div><div class="skeleton sk-line md"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="s band" id="applySection">
+            <div class="wrap two">
+                <div>
+                    <p class="eyebrow">Заявка</p>
+                    <h2>Подать заявление</h2>
+                    <p class="muted">Заполните форму. Заявка регистрируется в системе, а статус рассмотрения
+                        отображается в личном кабинете.</p>
+                    <ul class="req">
+                        <li>Укажите ФИО и контактный e-mail.</li>
+                        <li>Выберите вакансию или укажите желаемую должность.</li>
+                        <li>Кратко опишите опыт и причину выбора службы.</li>
+                    </ul>
+                </div>
+                <div class="panel formpanel">
+                    <h2>Форма заявки</h2>
+                    <div class="msg" id="applyMsg" role="status" hidden></div>
+                    <form id="applyForm" novalidate>
+                        <div class="field">
+                            <label for="applyName">ФИО</label>
+                            <input id="applyName" name="full_name" type="text" required minlength="2" maxlength="120"
+                                autocomplete="name" placeholder="Иванов Иван Иванович">
+                        </div>
+                        <div class="field">
+                            <label for="applyEmail">E-mail</label>
+                            <input id="applyEmail" name="email" type="email" required autocomplete="email"
+                                placeholder="name@example.com">
+                        </div>
+                        <div class="field">
+                            <label for="applyDiscord">Discord</label>
+                            <input id="applyDiscord" name="discord" type="text" maxlength="80"
+                                placeholder="username">
+                        </div>
+                        <div class="field">
+                            <label for="applyPosition">Вакансия</label>
+                            <select id="applyPosition" name="position" required>
+                                <option value="">Загрузка вакансий…</option>
+                            </select>
+                        </div>
+                        <div class="field" id="customPositionField" hidden>
+                            <label for="applyCustomPosition">Желаемая должность</label>
+                            <input id="applyCustomPosition" type="text" maxlength="160"
+                                placeholder="Укажите должность">
+                        </div>
+                        <div class="field">
+                            <label for="applyAbout">О себе</label>
+                            <textarea id="applyAbout" name="about" rows="5" maxlength="5000"
+                                placeholder="Опыт, навыки, причина выбора службы"></textarea>
+                        </div>
+                        <label class="check">
+                            <input id="applyConsent" type="checkbox" required>
+                            <span>Я подтверждаю достоверность сведений и согласен на обработку данных
+                                в соответствии с правилами портала.</span>
+                        </label>
+                        <button class="btn" type="submit" id="applySubmit">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/jobs.js"></script>
+</body>
+
+</html>

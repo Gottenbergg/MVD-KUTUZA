@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0A2A52">
+    <title>Руководство и состав — МВД РМРП</title>
+    <meta name="description" content="Руководство и состав Министерства внутренних дел РМРП: министр, заместители, подразделения и сотрудники органов внутренних дел.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="МВД РМРП">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Руководство и состав — МВД РМРП">
+    <meta property="og:description" content="Сотрудники органов внутренних дел в порядке иерархии должностей.">
+    <meta property="og:image" content="__SITE_URL__img/og-cover.jpg">
+    <meta property="og:url" content="__SITE_URL__sostav.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Руководство и состав — МВД РМРП">
+    <meta name="twitter:description" content="Сотрудники органов внутренних дел в порядке иерархии должностей.">
+    <meta name="twitter:image" content="__SITE_URL__img/og-cover.jpg">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <section class="top" data-bg="petrovka">
+            <div class="wrap">
+                <p class="eyebrow">Кадры ведомства</p>
+                <h1>Руководство и состав</h1>
+                <p>Сотрудники органов внутренних дел в порядке иерархии должностей. Карточки содержат
+                    звание, должность и подразделение.</p>
+            </div>
+        </section>
+        <section class="s">
+            <div class="wrap">
+                <div class="adminbar">
+                    <label class="sr-only" for="staffSearch">Поиск по составу</label>
+                    <input id="staffSearch" type="search" placeholder="Поиск по ФИО, званию или должности">
+                    <label class="sr-only" for="staffDepartment">Подразделение</label>
+                    <select id="staffDepartment">
+                        <option value="">Все подразделения</option>
+                    </select>
+                    <span class="admincount" id="staffCount"></span>
+                </div>
+                <div id="staffList" aria-live="polite" aria-busy="true">
+                    <span class="sr-only">Загрузка состава…</span>
+                    <div class="sk-grid" aria-hidden="true">
+                        <div class="sk-card"><div class="skeleton sk-img tall"></div><div class="sk-body"><div class="skeleton sk-line sm"></div><div class="skeleton sk-line lg"></div><div class="skeleton sk-line"></div></div></div>
+                        <div class="sk-card"><div class="skeleton sk-img tall"></div><div class="sk-body"><div class="skeleton sk-line sm"></div><div class="skeleton sk-line lg"></div><div class="skeleton sk-line"></div></div></div>
+                        <div class="sk-card"><div class="skeleton sk-img tall"></div><div class="sk-body"><div class="skeleton sk-line sm"></div><div class="skeleton sk-line lg"></div><div class="skeleton sk-line"></div></div></div>
+                        <div class="sk-card"><div class="skeleton sk-img tall"></div><div class="sk-body"><div class="skeleton sk-line sm"></div><div class="skeleton sk-line lg"></div><div class="skeleton sk-line"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/staff.js"></script>
+</body>
+
+</html>

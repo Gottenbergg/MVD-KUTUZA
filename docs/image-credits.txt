@@ -1,0 +1,98 @@
+Источники и лицензии изображений
+=================================
+
+Все фотографии взяты из Wikimedia Commons и распространяются на условиях
+свободных лицензий Creative Commons или переданы в общественное достояние.
+Файлы обрезаны, масштабированы и переконвертированы в WebP/AVIF для сайта.
+Оригиналы не изменялись.
+
+Изображения показывают реальные улицы и здания Москвы и используются как
+иллюстрации. Они не являются официальными документами, символикой или
+фотографиями реального ведомства.
+
+
+1. Здание Министерства внутренних дел, ул. Житная, 16
+   Оригинал: File:Ministry of Internal Affairs (Moscow).jpg
+   Автор: Lodo27 (Москва, Россия)
+   Лицензия: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+   Страница: https://commons.wikimedia.org/wiki/File:Ministry_of_Internal_Affairs_(Moscow).jpg
+   Производные файлы:
+     - img/hero.webp, img/hero-960.webp
+     - img/hero.avif, img/hero-960.avif
+     - img/mvd-building.webp
+     - img/news-1.webp
+     - img/auth-bg.webp
+     - img/og-cover.jpg (затемнённая обложка для социальных сетей)
+   Изменения: кадрирование, изменение размера, конвертация, тонирование обложки.
+
+
+2. Здание ГУ МВД России по Москве, ул. Петровка, 38
+   Оригинал: File:Petrovka, 38.JPG
+   Автор: Andres rus
+   Лицензия: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+   Страница: https://commons.wikimedia.org/wiki/File:Petrovka,_38.JPG
+   Производные файлы:
+     - img/petrovka.webp
+   Изменения: кадрирование, изменение размера, конвертация.
+
+
+3. Сотрудники полиции и техника на улице Москвы
+   Оригинал: File:2025-09-21 Moscow marathon, police and safety 01.jpg
+   Автор: Retired electrician
+   Лицензия: CC0 1.0 (общественное достояние) —
+     https://creativecommons.org/publicdomain/zero/1.0/
+   Страница: https://commons.wikimedia.org/wiki/File:2025-09-21_Moscow_marathon,_police_and_safety_01.jpg
+   Производные файлы:
+     - img/police-dps.webp
+   Изменения: кадрирование, изменение размера, конвертация.
+
+
+4. Патрульный автомобиль полиции, Москва
+   Оригинал: File:Moscow, Hyundai Solaris police, Sept 2025 01.jpg
+   Автор: Retired electrician
+   Лицензия: CC0 1.0 (общественное достояние) —
+     https://creativecommons.org/publicdomain/zero/1.0/
+   Страница: https://commons.wikimedia.org/wiki/File:Moscow,_Hyundai_Solaris_police,_Sept_2025_01.jpg
+   Производные файлы:
+     - img/police-car.webp
+     - img/news-3.webp
+   Изменения: кадрирование, изменение размера, конвертация.
+
+
+5. Тверская улица и здание Государственной думы, Москва
+   Оригинал: File:Moscow - 2024 - View of Tverskaya Street and the State Duma from Manezhnaya Square.jpg
+   Автор: Юрий Д.К.
+   Лицензия: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Страница: https://commons.wikimedia.org/wiki/File:Moscow_-_2024_-_View_of_Tverskaya_Street_and_the_State_Duma_from_Manezhnaya_Square.jpg
+   Производные файлы:
+     - img/moscow.webp
+     - img/news-2.webp
+   Изменения: кадрирование, изменение размера, конвертация.
+
+
+6. Московский Кремль, Сенатский дворец и Сенатская башня
+   Оригинал: File:Moscow - August 2025 - Kremlin Wall, Senate Palace, Senate Tower.jpg
+   Автор: Юрий Д.К.
+   Лицензия: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Страница: https://commons.wikimedia.org/wiki/File:Moscow_-_August_2025_-_Kremlin_Wall,_Senate_Palace,_Senate_Tower.jpg
+   Производные файлы:
+     - img/kremlin.webp
+     - img/direction-safety.webp
+   Изменения: кадрирование, изменение размера, конвертация.
+
+
+7. Символика сайта
+   Файл: img/favicon.svg
+   Автор: оригинальная работа проекта.
+   Лицензия: используется в рамках проекта.
+   Примечание: щит и звезда нарисованы специально для сайта и не являются
+   официальной эмблемой МВД России.
+
+
+Атрибуция при публикации
+------------------------
+
+При публикации материалов сайта в открытых источниках указывайте авторов и
+лицензии, перечисленные выше. Для изображений CC BY и CC BY-SA обязательно
+указание автора и ссылки на лицензию; для CC0 указание автора не требуется,
+но приведено из уважения к автору.

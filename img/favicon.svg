@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="МВД РМРП">
+    <rect width="64" height="64" rx="12" fill="#0B1E36"/>
+    <path d="M32 7.5 53 14v16.4C53 43.2 44 51.8 32 56.5 20 51.8 11 43.2 11 30.4V14z"
+        fill="#0B1E36" stroke="#C9A24B" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M32 14.5 46.5 19v10.6c0 9.6-6 16-14.5 19.6-8.5-3.6-14.5-10-14.5-19.6V19z"
+        fill="none" stroke="#C9A24B" stroke-width="1.2" opacity=".65"/>
+    <path d="M22 24h20M22 29.5h20M22 35h13" stroke="#EADBB8" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="40.5" cy="39.5" r="4" fill="#C9A24B"/>
+</svg>

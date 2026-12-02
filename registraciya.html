@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#0A2A52">
+    <title>Регистрация — МВД РМРП</title>
+    <meta name="description" content="Создание аккаунта гражданина на официальном портале Министерства внутренних дел РМРП.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="МВД РМРП">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Регистрация — МВД РМРП">
+    <meta property="og:description" content="Создайте аккаунт гражданина на портале ведомства.">
+    <meta property="og:image" content="__SITE_URL__img/og-cover.jpg">
+    <meta property="og:url" content="__SITE_URL__registraciya.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Регистрация — МВД РМРП">
+    <meta name="twitter:description" content="Создайте аккаунт гражданина на портале ведомства.">
+    <meta name="twitter:image" content="__SITE_URL__img/og-cover.jpg">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <section class="authsec">
+            <div class="wrap">
+                <div class="authsplit">
+                    <div class="auth-visual">
+                        <img src="img/auth-bg.webp" width="1000" height="1250" alt="" loading="lazy" decoding="async">
+                        <div class="auth-visual-inner">
+                            <p class="eyebrow">Гражданам</p>
+                            <h2>Один аккаунт — все сервисы ведомства</h2>
+                            <p>Обращения, заявки на службу, статусы рассмотрения и официальные уведомления
+                                в едином личном кабинете.</p>
+                        </div>
+                    </div>
+                    <div class="authcard">
+                        <h1>Создать аккаунт</h1>
+                        <p class="sub">После регистрации вы сможете войти в личный кабинет. Должность и статус
+                            выдаёт администратор.</p>
+                        <div class="msg" id="msg" role="status" hidden></div>
+                        <form id="registerForm" novalidate>
+                            <div class="field">
+                                <label for="name">ФИО / отображаемое имя</label>
+                                <input id="name" name="name" type="text" autocomplete="name" required minlength="2"
+                                    maxlength="60" placeholder="Иванов Иван Иванович">
+                            </div>
+                            <div class="field">
+                                <label for="email">E-mail</label>
+                                <input id="email" name="email" type="email" autocomplete="username" required
+                                    placeholder="name@example.com">
+                                <p class="hint">Используется для входа. На него не отправляются письма.</p>
+                            </div>
+                            <div class="field">
+                                <label for="password">Пароль</label>
+                                <input id="password" name="password" type="password" autocomplete="new-password" required
+                                    minlength="8" maxlength="128" placeholder="Не менее 8 символов">
+                            </div>
+                            <div class="field">
+                                <label for="password2">Повторите пароль</label>
+                                <input id="password2" name="password2" type="password" autocomplete="new-password" required
+                                    minlength="8" maxlength="128" placeholder="Ещё раз">
+                            </div>
+                            <label class="check">
+                                <input id="terms" type="checkbox" required>
+                                <span>Я принимаю правила портала и согласен на обработку персональных данных.</span>
+                            </label>
+                            <button class="btn" type="submit" id="submit">Зарегистрироваться</button>
+                        </form>
+                        <p class="authlinks">Уже есть аккаунт? <a href="vhod.html">Войти</a></p>
+                        <p class="note">Первый зарегистрированный аккаунт автоматически становится администратором.
+                            Аккаунты хранятся на сервере Cloudflare.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        (function () {
+            const form = document.getElementById("registerForm");
+            const msg = document.getElementById("msg");
+            const submit = document.getElementById("submit");
+
+            function show(text, ok) {
+                msg.hidden = false;
+                msg.className = "msg " + (ok ? "ok" : "err");
+                msg.textContent = text;
+            }
+
+            try {
+                const me = Auth.current();
+                if (me) show("Вы уже вошли как " + me.name + ". Новый аккаунт станет отдельной учётной записью.", true);
+            } catch (e) {
+                show(e.message);
+            }
+
+            form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+                msg.hidden = true;
+                const name = document.getElementById("name").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const password = document.getElementById("password").value;
+                const password2 = document.getElementById("password2").value;
+                const terms = document.getElementById("terms").checked;
+
+                if (name.length < 2) return show("Укажите имя (не менее 2 символов).");
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return show("Укажите корректный e-mail.");
+                if (password.length < 8) return show("Пароль должен содержать не менее 8 символов.");
+                if (password !== password2) return show("Пароли не совпадают.");
+                if (!terms) return show("Необходимо принять правила портала.");
+
+                submit.disabled = true;
+                submit.textContent = "Создание аккаунта…";
+                try {
+                    await Auth.register({ name: name, email: email, password: password });
+                    location.href = "akkaunt.html";
+                } catch (err) {
+                    show(err.message || "Не удалось создать аккаунт.");
+                    submit.disabled = false;
+                    submit.textContent = "Зарегистрироваться";
+                }
+            });
+        })();
+    </script>
+</body>
+
+</html>
